@@ -1,0 +1,9 @@
+{
+  "name": "gas-edu-deck-v2-scripts",
+  "private": true,
+  "description": "반도체 Gas 교육자료 블루프린트 스타일(v2) PPT 생성용 참조 스크립트. templates/gas-edu-deck-skill.md와 함께 사용.",
+  "dependencies": {
+    "pptxgenjs": "^4.0.1",
+    "sharp": "^0.35.6"
+  }
+}
